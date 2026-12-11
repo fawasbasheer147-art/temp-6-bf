@@ -4796,3 +4796,32 @@ hr {
     position: relative;
     top: 40px;
 }
+/* Leora credit: one small line (from the leora-invite skill). Change --leora-ink to the template's main colour. */
+.leora-credit {
+    --leora-ink: var(--text-primary, #610B14);
+    background: var(--bg-color, transparent);
+    text-align: center;
+    padding: 6px 20px calc(26px + env(safe-area-inset-bottom));
+}
+body.hero-active .leora-credit { visibility: hidden; }
+.leora-credit a {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    color: #8a7a6e;
+    text-decoration: none;
+}
+.leora-heart { color: #b49a72; }
+.leora-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.35rem;
+    letter-spacing: 0;
+    color: var(--leora-ink);
+    vertical-align: -2px;
+    margin-left: 2px;
+}
+
+/* Last page: tighter spacing */
+.thankyou-section { padding: 34px 15px 4px; }
+.insha-image { margin-bottom: 4px; }
+.thankyou-section .bl { width: 180px; margin-top: 4px; }
