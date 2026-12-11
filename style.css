@@ -4825,3 +4825,9 @@ body.hero-active .leora-credit { visibility: hidden; }
 .thankyou-section { padding: 34px 15px 4px; }
 .insha-image { margin-bottom: 4px; }
 .thankyou-section .bl { width: 180px; margin-top: 4px; }
+.leora-ig {
+    color: var(--leora-ink);
+    margin-left: 6px;
+    vertical-align: -2px;
+    opacity: 0.85;
+}
